@@ -5,337 +5,203 @@
 <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
 <title>Rupa Mohanty · Project Coordinator</title>
 <meta name="description" content="Portfolio of Rupa Mohanty, Project Coordinator in Bhubaneswar, Odisha with 7+ years of experience across manufacturing, environmental consultancy, electrical consultancy and the lubricants industry."/>
-<meta name="theme-color" content="#F4EFE6"/>
+<meta name="theme-color" content="#FFFFFF"/>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet"/>
 <style>
 *{box-sizing:border-box;margin:0;padding:0;}
 :root{
-  --paper:#F4EFE6;
-  --paper-2:#EDE6D9;
-  --card:#FFFCF6;
-  --ink:#16171B;
-  --ink-2:#3B3A36;
-  --muted:#6B675E;
-  --line:#DED5C4;
-  --accent:#E0502A;
-  --accent-soft:#FBE3D9;
-  --forest:#1E4D3B;
-  --forest-soft:#DCEBE2;
-  --butter:#F3C64F;
-  --butter-soft:#FBEFC8;
-  --sky:#3A6FD8;
-  --sky-soft:#DFE8FA;
-  --serif:'Fraunces',Georgia,serif;
-  --sans:'Manrope',system-ui,-apple-system,Segoe UI,sans-serif;
-  --r:18px;
-  --wrap:1180px;
+  --bg:#FFFFFF;
+  --bg-alt:#F6F8FA;
+  --ink:#111827;
+  --text:#374151;
+  --muted:#6B7280;
+  --line:#E5E7EB;
+  --navy:#14284B;
+  --navy-2:#1E3A6B;
+  --accent:#1F5FAE;
+  --accent-soft:#EAF1FA;
+  --sans:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+  --serif:'Source Serif 4',Georgia,'Times New Roman',serif;
+  --wrap:1120px;
+  --r:10px;
 }
-html{scroll-behavior:smooth;scroll-padding-top:84px;}
-body{font-family:var(--sans);background:var(--paper);color:var(--ink);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden;}
+html{scroll-behavior:smooth;scroll-padding-top:80px;}
+body{font-family:var(--sans);background:var(--bg);color:var(--text);font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden;}
 img{max-width:100%;display:block;}
 a{color:inherit;}
 .wrap{max-width:var(--wrap);margin:0 auto;padding:0 32px;}
 @media(max-width:700px){.wrap{padding:0 16px;}}
-::selection{background:var(--butter);color:var(--ink);}
+h1,h2,h3{color:var(--ink);}
 
 /* ===== NAV ===== */
-.nav{position:sticky;top:0;z-index:50;background:rgba(244,239,230,.82);backdrop-filter:saturate(1.4) blur(12px);-webkit-backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid transparent;transition:border-color .3s;}
-.nav.scrolled{border-bottom-color:var(--line);}
-.progress{position:absolute;left:0;bottom:-1px;height:2px;width:100%;background:var(--accent);transform:scaleX(0);transform-origin:left;pointer-events:none;}
+.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--line);}
 .nav-inner{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px;}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:16px;letter-spacing:-.2px;}
-.brand-mark{width:34px;height:34px;border-radius:10px;background:var(--ink);color:var(--paper);display:grid;place-items:center;font-family:var(--serif);font-style:italic;font-weight:600;font-size:17px;}
-.nav-links{display:flex;gap:4px;list-style:none;}
-.nav-links a{display:block;padding:8px 14px;border-radius:999px;text-decoration:none;font-size:14px;font-weight:600;color:var(--ink-2);transition:background .2s,color .2s;}
-.nav-links a:hover,.nav-links a.active{background:var(--card);color:var(--ink);}
-.nav-cta{display:flex;gap:8px;align-items:center;}
-.menu-btn{display:none;width:42px;height:42px;border-radius:12px;border:1px solid var(--line);background:var(--card);cursor:pointer;align-items:center;justify-content:center;}
-.menu-btn span{display:block;width:16px;height:2px;background:var(--ink);position:relative;}
-.menu-btn span::before,.menu-btn span::after{content:'';position:absolute;left:0;width:16px;height:2px;background:var(--ink);}
+.brand{text-decoration:none;font-weight:700;font-size:17px;color:var(--ink);letter-spacing:-.2px;}
+.brand span{color:var(--muted);font-weight:500;margin-left:8px;font-size:14px;}
+.nav-links{display:flex;gap:28px;list-style:none;}
+.nav-links a{text-decoration:none;font-size:14.5px;font-weight:500;color:var(--text);padding:6px 0;border-bottom:2px solid transparent;transition:color .2s,border-color .2s;}
+.nav-links a:hover{color:var(--ink);}
+.nav-links a.active{color:var(--accent);border-bottom-color:var(--accent);}
+.nav-right{display:flex;align-items:center;gap:10px;}
+.menu-btn{display:none;width:40px;height:40px;border-radius:8px;border:1px solid var(--line);background:#fff;cursor:pointer;align-items:center;justify-content:center;}
+.menu-btn span,.menu-btn span::before,.menu-btn span::after{display:block;width:16px;height:2px;background:var(--ink);position:relative;}
+.menu-btn span::before,.menu-btn span::after{content:'';position:absolute;left:0;}
 .menu-btn span::before{top:-5px;}.menu-btn span::after{top:5px;}
-@media(max-width:860px){
-  .nav-links{display:none;position:absolute;top:68px;left:16px;right:16px;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:8px;box-shadow:0 20px 40px rgba(22,23,27,.12);}
+@media(max-width:900px){
+  .brand span{display:none;}
+  .nav-links{display:none;position:absolute;top:68px;left:0;right:0;flex-direction:column;gap:0;background:#fff;border-bottom:1px solid var(--line);padding:8px 16px 16px;box-shadow:0 12px 24px rgba(17,24,39,.06);}
   .nav.open .nav-links{display:flex;}
-  .nav-links a{padding:12px 14px;}
+  .nav-links a{display:block;padding:12px 0;border-bottom:1px solid var(--line);}
+  .nav-links a.active{border-bottom-color:var(--line);}
   .menu-btn{display:flex;}
-  .nav-cta .btn-sm{display:none;}
+  .nav-right .btn{display:none;}
 }
 
 /* ===== BUTTONS ===== */
-.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 24px;border-radius:999px;font-weight:700;font-size:15px;text-decoration:none;border:1.5px solid var(--ink);transition:transform .2s,box-shadow .2s,background .2s,color .2s;cursor:pointer;}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:8px;font-weight:600;font-size:15px;text-decoration:none;border:1px solid transparent;transition:background .2s,border-color .2s,color .2s;}
 .btn svg{width:16px;height:16px;flex-shrink:0;}
-.btn-dark{background:var(--ink);color:var(--paper);}
-.btn-dark:hover{transform:translateY(-2px);box-shadow:4px 4px 0 var(--accent);}
-.btn-ghost{background:transparent;color:var(--ink);}
-.btn-ghost:hover{background:var(--ink);color:var(--paper);}
-.btn-sm{padding:9px 18px;font-size:14px;}
+.btn-primary{background:var(--navy);color:#fff;}
+.btn-primary:hover{background:var(--navy-2);}
+.btn-outline{background:#fff;color:var(--ink);border-color:#D1D5DB;}
+.btn-outline:hover{border-color:var(--ink);}
+.btn-sm{padding:9px 16px;font-size:14px;}
 
 /* ===== HERO ===== */
-.hero{padding:56px 0 72px;}
-.hero-grid{display:grid;grid-template-columns:1.25fr .85fr;gap:56px;align-items:center;}
-@media(max-width:900px){.hero-grid{grid-template-columns:1fr;gap:40px;}}
-.status{display:inline-flex;align-items:center;gap:10px;font-size:14px;font-weight:700;color:var(--forest);margin-bottom:26px;}
-.status::before{content:'';width:8px;height:8px;background:var(--forest);transform:rotate(45deg);}
-.hero h1{font-family:var(--serif);font-weight:600;font-size:clamp(42px,6.4vw,84px);line-height:1;letter-spacing:-.025em;margin-bottom:28px;font-variation-settings:'opsz' 144;}
-.hero h1 em{font-style:italic;color:var(--accent);}
-.hero h1 .hl{position:relative;white-space:nowrap;}
-.hero h1 .hl::after{content:'';position:absolute;left:-4px;right:-4px;bottom:.08em;height:.28em;background:var(--butter);z-index:-1;border-radius:4px;transform:rotate(-1deg);transform-origin:left;transition:transform .9s cubic-bezier(.2,.8,.2,1) 1.05s;}
-.hero h1 .w{display:inline-block;overflow:hidden;vertical-align:top;padding:0 .06em .14em 0;margin:0 -.06em -.14em 0;}
-.hero h1 .w > span{display:inline-block;}
-.js .hero h1 .w > span{transform:translateY(112%);transition:transform 1s cubic-bezier(.2,.8,.2,1);transition-delay:calc(var(--i,0) * 75ms + 120ms);}
-.js .hero h1.in .w > span{transform:none;}
-.js .hero h1 .hl::after{transform:rotate(-1deg) scaleX(0);}
-.js .hero h1.in .hl::after{transform:rotate(-1deg) scaleX(1);}
-.hero h1 .hl{z-index:0;isolation:isolate;}
-.hero-sub{font-size:18px;color:var(--ink-2);max-width:540px;margin-bottom:34px;}
+.hero{padding:80px 0 72px;}
+.hero-grid{display:grid;grid-template-columns:1.4fr .8fr;gap:64px;align-items:center;}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr;gap:40px;}.hero{padding:48px 0 56px;}}
+.kicker{font-size:13px;font-weight:600;letter-spacing:1.6px;text-transform:uppercase;color:var(--accent);margin-bottom:16px;}
+.hero h1{font-family:var(--serif);font-weight:600;font-size:clamp(40px,5.4vw,62px);line-height:1.08;letter-spacing:-.5px;margin-bottom:22px;}
+.hero-sub{font-size:18px;color:var(--text);max-width:600px;margin-bottom:32px;}
 .hero-actions{display:flex;flex-wrap:wrap;gap:12px;}
-.hero-meta{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:36px;font-size:14px;color:var(--muted);font-weight:500;}
-.hero-meta span{display:inline-flex;align-items:center;gap:7px;}
-.hero-meta svg{width:15px;height:15px;color:var(--ink-2);}
-
-.portrait{position:relative;max-width:400px;margin-left:auto;width:100%;perspective:1000px;}
-@media(max-width:900px){.portrait{margin:0 auto;max-width:340px;}}
-.portrait-frame{position:relative;aspect-ratio:4/5;border-radius:200px 200px var(--r) var(--r);overflow:hidden;background:var(--sky-soft);border:1.5px solid var(--ink);box-shadow:10px 10px 0 var(--ink);transform:rotateY(calc(var(--mx,0) * 9deg)) rotateX(calc(var(--my,0) * -9deg));transition:transform .6s cubic-bezier(.2,.8,.2,1);}
-.portrait-frame img{width:100%;height:100%;object-fit:cover;object-position:center top;transform:scale(1.07) translate(calc(var(--mx,0) * -14px),calc(var(--my,0) * -14px));transition:transform .6s cubic-bezier(.2,.8,.2,1);}
-.badge{position:absolute;background:var(--card);border:1.5px solid var(--ink);border-radius:14px;padding:10px 14px;font-size:13px;font-weight:600;line-height:1.35;box-shadow:4px 4px 0 var(--ink);translate:calc(var(--mx,0) * -34px) calc(var(--my,0) * -34px);transition:translate .6s cubic-bezier(.2,.8,.2,1);z-index:2;}
-.badge b{display:block;font-family:var(--serif);font-size:24px;font-weight:600;line-height:1.05;}
-.badge-1{left:-36px;bottom:56px;transform:rotate(-4deg);animation:bob1 5s ease-in-out infinite;}
-.badge-2{right:-20px;top:40px;transform:rotate(5deg);background:var(--butter);animation:bob2 6s ease-in-out infinite;}
-@keyframes bob1{50%{transform:rotate(-2deg) translateY(-9px);}}
-@keyframes bob2{50%{transform:rotate(7deg) translateY(7px);}}
-.badge small{display:block;font-size:11px;font-weight:700;letter-spacing:.8px;text-transform:uppercase;color:var(--muted);margin-bottom:2px;}
-.badge-2 small{color:var(--ink-2);}
-@media(max-width:500px){.badge-1{left:-6px;}.badge-2{right:-6px;}}
-
-/* ===== MARQUEE ===== */
-.marquee-wrap{overflow:hidden;padding:20px 0;}
-.marquee{background:var(--ink);color:var(--paper);overflow:hidden;padding:18px 0;transform:rotate(-1.2deg);margin:0 -20px;border-top:2px solid var(--ink);}
-.marquee-track{display:flex;gap:0;width:max-content;will-change:transform;}
-.marquee-track span{font-family:var(--serif);font-size:24px;font-style:italic;font-weight:500;padding:0 22px;white-space:nowrap;display:inline-flex;align-items:center;gap:44px;}
-.marquee-track span::after{content:'';width:8px;height:8px;border-radius:50%;background:var(--butter);}
-
-/* ===== SECTIONS ===== */
-.section{padding:110px 0;}
-@media(max-width:700px){.section{padding:72px 0;}}
-.eyebrow{display:flex;align-items:center;gap:14px;font-size:14px;font-weight:700;color:var(--ink);margin-bottom:22px;}
-.eyebrow b{font-family:var(--serif);font-style:italic;font-weight:600;font-size:21px;color:var(--accent);line-height:1;}
-.eyebrow::after{content:'';flex:1;height:1px;background:currentColor;opacity:.22;transform-origin:left;transition:transform 1.4s cubic-bezier(.2,.8,.2,1) .25s;}
-.js .reveal:not(.in) .eyebrow::after{transform:scaleX(0);}
-.h2{font-family:var(--serif);font-weight:600;font-size:clamp(34px,4.4vw,56px);line-height:1.05;letter-spacing:-1.2px;max-width:780px;}
-.h2 em{font-style:italic;color:var(--accent);}
-.lead{font-size:17px;color:var(--ink-2);max-width:620px;margin-top:18px;}
-.sec-head{margin-bottom:52px;}
+.hero-meta{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:36px;padding-top:24px;border-top:1px solid var(--line);font-size:14.5px;color:var(--muted);}
+.hero-meta span{display:inline-flex;align-items:center;gap:8px;}
+.hero-meta svg{width:16px;height:16px;color:var(--accent);}
+.photo{max-width:360px;width:100%;margin-left:auto;}
+@media(max-width:900px){.photo{margin:0;max-width:300px;}}
+.photo-frame{aspect-ratio:4/5;border-radius:var(--r);overflow:hidden;background:var(--bg-alt);border:1px solid var(--line);}
+.photo-frame img{width:100%;height:100%;object-fit:cover;object-position:center top;}
 
 /* ===== STATS ===== */
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:96px;}
-@media(max-width:900px){.stats{grid-template-columns:repeat(2,1fr);}}
-.stat{border-radius:var(--r);padding:26px 24px 24px;border:1.5px solid var(--ink);position:relative;transition:transform .25s;}
-.stat:hover{transform:translateY(-4px) rotate(-.5deg);}
-.stat:nth-child(1){background:var(--butter-soft);}
-.stat:nth-child(2){background:var(--accent-soft);}
-.stat:nth-child(3){background:var(--forest-soft);}
-.stat:nth-child(4){background:var(--sky-soft);}
-.stat-num{font-family:var(--serif);font-size:clamp(44px,5vw,64px);font-weight:600;line-height:1;letter-spacing:-1.5px;}
-.stat-num sup{font-size:.5em;vertical-align:.7em;margin-left:2px;}
-.stat-label{margin-top:12px;font-size:14px;font-weight:600;color:var(--ink-2);line-height:1.45;}
-.stat-label small{display:block;font-weight:500;color:var(--muted);font-size:13px;margin-top:2px;}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);border-radius:var(--r);margin-top:72px;background:#fff;}
+.stat{padding:26px 28px;border-left:1px solid var(--line);}
+.stat:first-child{border-left:none;}
+@media(max-width:800px){
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .stat{padding:22px 18px;}
+  .stat:nth-child(3){border-left:none;}
+  .stat:nth-child(n+3){border-top:1px solid var(--line);}
+}
+.stat-num{font-family:var(--serif);font-size:40px;font-weight:600;line-height:1;color:var(--navy);}
+.stat-label{margin-top:10px;font-size:14.5px;font-weight:600;color:var(--ink);}
+.stat-label small{display:block;font-weight:400;color:var(--muted);font-size:13.5px;margin-top:2px;}
+
+/* ===== SECTIONS ===== */
+.section{padding:96px 0;}
+.section.alt{background:var(--bg-alt);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+@media(max-width:700px){.section{padding:64px 0;}}
+.sec-head{margin-bottom:48px;max-width:720px;}
+.sec-label{font-size:13px;font-weight:600;letter-spacing:1.6px;text-transform:uppercase;color:var(--accent);margin-bottom:12px;}
+.h2{font-family:var(--serif);font-weight:600;font-size:clamp(30px,3.6vw,40px);line-height:1.2;letter-spacing:-.3px;}
+.lead{font-size:17px;color:var(--text);margin-top:14px;}
 
 /* ===== ABOUT ===== */
 .about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:64px;align-items:start;}
 @media(max-width:900px){.about-grid{grid-template-columns:1fr;gap:40px;}}
-.about-text p{font-size:18px;color:var(--ink-2);margin-bottom:18px;}
-.about-text p strong{color:var(--ink);font-weight:700;}
-.seeking{margin-top:30px;padding:22px 24px;background:var(--card);border:1px dashed var(--muted);border-radius:var(--r);}
-.seeking h3{font-size:13px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:var(--muted);margin-bottom:14px;}
-.pills{display:flex;flex-wrap:wrap;gap:8px;}
-.pill{display:inline-flex;align-items:center;gap:8px;padding:8px 16px;border-radius:999px;background:var(--forest);color:#F2F7F4;font-size:14px;font-weight:600;}
-.focus-list{display:flex;flex-direction:column;gap:14px;}
-.focus{display:grid;grid-template-columns:52px 1fr;gap:18px;padding:22px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);transition:border-color .2s,transform .2s;}
-.focus:hover{border-color:var(--ink);transform:translateX(4px);}
-.focus-n{font-family:var(--serif);font-size:44px;font-weight:600;line-height:.9;letter-spacing:-1px;color:var(--accent);}
-.focus:nth-child(2) .focus-n{color:var(--sky);}
-.focus:nth-child(3) .focus-n{color:var(--forest);}
-.focus h3{font-size:17px;font-weight:800;margin-bottom:4px;letter-spacing:-.2px;}
-.focus p{font-size:14.5px;color:var(--muted);line-height:1.55;}
+.about-text p{font-size:17px;margin-bottom:18px;}
+.about-text strong{color:var(--ink);font-weight:600;}
+.industries{margin-top:28px;}
+.industries h3{font-size:13px;font-weight:600;letter-spacing:1.2px;text-transform:uppercase;color:var(--muted);margin-bottom:12px;}
+.tags{display:flex;flex-wrap:wrap;gap:8px;}
+.tag{font-size:14px;font-weight:500;padding:6px 14px;border-radius:6px;background:var(--accent-soft);color:var(--navy);}
+.focus-list{border-top:1px solid var(--line);}
+.focus{padding:22px 0;border-bottom:1px solid var(--line);}
+.focus h3{font-size:17px;font-weight:600;margin-bottom:6px;}
+.focus p{font-size:15px;color:var(--muted);}
 
 /* ===== WORKFLOW ===== */
-.flow-sec{background:var(--forest);color:#EEF4F0;border-radius:32px;margin:0 16px;}
-@media(max-width:700px){.flow-sec{margin:0 8px;border-radius:24px;}}
-.flow-sec .eyebrow{color:#EEF4F0;}
-.flow-sec .eyebrow b{color:var(--butter);}
-.flow-sec .h2 em{color:var(--butter);}
-.flow-sec .lead{color:#BCD2C6;}
-.flow{list-style:none;display:grid;grid-template-columns:repeat(7,1fr);gap:12px;counter-reset:step;position:relative;}
-.flow::before{content:'';position:absolute;top:27px;left:28px;right:12%;height:2px;background:repeating-linear-gradient(90deg,rgba(243,198,79,.55) 0 8px,transparent 8px 16px);background-size:16px 2px;animation:dashx 1.1s linear infinite;}
-.flow::after{content:'';position:absolute;top:27px;left:28px;height:2px;width:var(--fill,0px);background:var(--butter);transition:width 1s cubic-bezier(.65,0,.35,1);}
-.flow.reset::after{transition:none;}
-@keyframes dashx{to{background-position:16px 0;}}
-@keyframes dashy{to{background-position:0 16px;}}
-.flow li{counter-increment:step;position:relative;display:flex;flex-direction:column;align-items:flex-start;}
-.flow-dot{width:56px;height:56px;border-radius:50%;background:var(--forest);border:2px solid var(--butter);display:grid;place-items:center;font-family:var(--serif);font-weight:600;font-size:20px;color:var(--butter);position:relative;z-index:1;transition:background .45s,color .45s,transform .45s cubic-bezier(.2,.8,.2,1),box-shadow .45s;}
-.flow li.done .flow-dot{background:var(--butter);color:var(--forest);}
-.flow li.on .flow-dot{background:var(--butter);color:var(--forest);transform:scale(1.12);box-shadow:0 0 0 9px rgba(243,198,79,.16);}
-.flow li h3{transition:color .45s;}
-.flow.running li:not(.on):not(.done) h3{color:rgba(255,255,255,.55);}
-.flow li:hover .flow-dot{background:var(--butter);color:var(--forest);}
-.flow-dot::before{content:counter(step,decimal-leading-zero);}
-.flow h3{font-size:15px;font-weight:700;margin-top:16px;line-height:1.3;color:#fff;}
-.flow p{font-size:13px;color:#A9C3B5;margin-top:6px;line-height:1.5;}
+.flow{list-style:none;display:grid;grid-template-columns:repeat(7,1fr);counter-reset:step;border:1px solid var(--line);border-radius:var(--r);background:#fff;}
+.flow li{counter-increment:step;padding:24px 18px;border-left:1px solid var(--line);}
+.flow li:first-child{border-left:none;}
+.flow li::before{content:counter(step,decimal-leading-zero);display:block;font-size:13px;font-weight:700;color:var(--accent);margin-bottom:10px;letter-spacing:.5px;}
+.flow h3{font-size:15px;font-weight:600;line-height:1.35;}
+.flow p{font-size:13.5px;color:var(--muted);margin-top:6px;line-height:1.5;}
 @media(max-width:1000px){
-  .flow{grid-template-columns:1fr;gap:0;}
-  .flow::before{top:28px;bottom:28px;left:27px;right:auto;width:2px;height:auto;background:repeating-linear-gradient(180deg,rgba(243,198,79,.55) 0 8px,transparent 8px 16px);background-size:2px 16px;animation-name:dashy;}
-  .flow::after{top:28px;left:27px;width:2px;height:var(--fill,0px);transition:height 1s cubic-bezier(.65,0,.35,1);}
-  .flow li{display:grid;grid-template-columns:56px 1fr;column-gap:18px;padding-bottom:22px;}
-  .flow li:last-child{padding-bottom:0;}
-  .flow-dot{grid-row:span 2;}
-  .flow h3{margin-top:6px;}
+  .flow{grid-template-columns:1fr;}
+  .flow li{display:grid;grid-template-columns:44px 1fr;padding:16px 20px;border-left:none;border-top:1px solid var(--line);}
+  .flow li:first-child{border-top:none;}
+  .flow li::before{margin:2px 0 0;grid-row:span 2;}
   .flow p{margin-top:2px;}
 }
-.flow-foot{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:56px;}
+.flow-foot{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:16px;}
 @media(max-width:700px){.flow-foot{grid-template-columns:1fr;}}
-.flow-card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:var(--r);padding:22px 24px;}
-.flow-card h3{font-size:16px;font-weight:700;color:#fff;margin-bottom:6px;}
-.flow-card p{font-size:14.5px;color:#BCD2C6;}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:24px 26px;}
+.card h3{font-size:16px;font-weight:600;margin-bottom:6px;}
+.card p{font-size:15px;color:var(--muted);}
 
 /* ===== EXPERIENCE ===== */
-.gantt{background:var(--card);border:1.5px solid var(--ink);border-radius:var(--r);padding:28px 28px 22px;margin-bottom:56px;box-shadow:8px 8px 0 var(--ink);}
-@media(max-width:700px){.gantt{padding:20px 16px 16px;box-shadow:5px 5px 0 var(--ink);}}
-.gantt-title{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:22px;}
-.gantt-title h3{font-size:13px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:var(--muted);}
-.gantt-title span{font-size:13px;color:var(--muted);font-weight:600;}
-.g-body{position:relative;}
-.g-grid{position:absolute;inset:0 0 26px 190px;display:flex;pointer-events:none;}
-.g-grid div{flex:1;border-left:1px dashed var(--line);}
-.g-grid div:last-child{border-right:1px dashed var(--line);}
-.g-row{display:grid;grid-template-columns:190px 1fr;align-items:center;min-height:52px;position:relative;}
-.g-label{font-size:14px;font-weight:700;padding-right:16px;line-height:1.25;}
-.g-label small{display:block;font-weight:500;color:var(--muted);font-size:12.5px;}
-.g-track{position:relative;height:34px;}
-.g-bar{position:absolute;top:0;height:100%;border-radius:9px;border:1.5px solid var(--ink);display:flex;align-items:center;padding:0 7px;font-size:11.5px;font-weight:700;white-space:nowrap;overflow:hidden;transform-origin:left;transition:transform 1s cubic-bezier(.2,.8,.2,1),opacity .3s,box-shadow .3s;}
-.g-body:hover .g-row:not(:hover) .g-bar{opacity:.35;}
-.g-row:hover .g-bar{box-shadow:3px 3px 0 var(--ink);}
-.g-row .g-label{transition:opacity .3s;}
-.g-body:hover .g-row:not(:hover) .g-label{opacity:.45;}
-.g-bar.c1{background:var(--sky-soft);}
-.g-bar.c2{background:var(--forest-soft);}
-.g-bar.c3{background:var(--butter);}
-.g-bar.c4{background:var(--accent);color:#fff;}
-.g-bar.live{border-right-style:dashed;border-top-right-radius:0;border-bottom-right-radius:0;}
-.g-axis{display:grid;grid-template-columns:190px 1fr;margin-top:6px;}
-.g-years{display:flex;}
-.g-years span{flex:1;font-size:12px;font-weight:700;color:var(--muted);padding-left:6px;}
-.js .g-bar{transform:scaleX(0);}
-.js .gantt.in .g-bar{transform:scaleX(1);}
-@media(max-width:700px){
-  .g-grid{left:0;}
-  .g-row{grid-template-columns:1fr;padding:6px 0;}
-  .g-label{padding:8px 0 6px;}
-  .g-axis{grid-template-columns:1fr;}
-  .g-years span{font-size:10.5px;padding-left:3px;}
-  .g-bar{font-size:0;padding:0;}
-}
-
-.jobs{display:flex;flex-direction:column;}
-.job{display:grid;grid-template-columns:300px 1fr;gap:40px;padding:40px 0;border-top:1px solid var(--line);}
-.job:last-child{border-bottom:1px solid var(--line);}
-@media(max-width:860px){.job{grid-template-columns:1fr;gap:18px;padding:32px 0;}}
-.job-meta{position:sticky;top:96px;align-self:start;}
-@media(max-width:860px){.job-meta{position:static;}}
-.job-when{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;color:var(--ink-2);background:var(--paper-2);padding:5px 12px;border-radius:999px;margin-bottom:14px;}
-.job-when.now{background:var(--accent);color:#fff;}
-.job-when.now::before{content:'';width:7px;height:7px;border-radius:50%;background:#fff;}
-.job-role{font-family:var(--serif);font-size:28px;font-weight:600;line-height:1.1;letter-spacing:-.5px;}
-.job-co{font-size:16px;font-weight:600;color:var(--muted);margin-top:6px;}
-.job ul{list-style:none;display:flex;flex-direction:column;gap:12px;}
-.job li{position:relative;padding-left:28px;font-size:16px;color:var(--ink-2);}
-.job li::before{content:'';position:absolute;left:0;top:.55em;width:14px;height:8px;border-left:2px solid var(--accent);border-bottom:2px solid var(--accent);transform:rotate(-45deg);}
-.js .job.reveal li{opacity:0;transform:translateX(-12px);transition:opacity .6s,transform .6s cubic-bezier(.2,.8,.2,1);transition-delay:calc(var(--i,0) * 70ms + .2s);}
-.js .job.reveal.in li{opacity:1;transform:none;}
+.jobs{border-top:1px solid var(--line);}
+.job{display:grid;grid-template-columns:280px 1fr;gap:48px;padding:40px 0;border-bottom:1px solid var(--line);}
+@media(max-width:860px){.job{grid-template-columns:1fr;gap:16px;padding:32px 0;}}
+.job-when{font-size:14px;font-weight:600;color:var(--muted);margin-bottom:8px;}
+.job-when.now{color:var(--accent);}
+.job-role{font-size:20px;font-weight:600;line-height:1.3;}
+.job-co{font-size:15.5px;color:var(--text);margin-top:4px;}
+.job ul{list-style:none;display:flex;flex-direction:column;gap:10px;}
+.job li{position:relative;padding-left:20px;font-size:16px;}
+.job li::before{content:'';position:absolute;left:0;top:.7em;width:6px;height:6px;border-radius:50%;background:var(--accent);}
 
 /* ===== SKILLS ===== */
-.skills-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;}
-.tools-panel{grid-column:1/-1;}
+.skills-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;}
 @media(max-width:900px){.skills-grid{grid-template-columns:1fr;}}
-.panel{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:32px;}
-@media(max-width:700px){.panel{padding:24px 20px;}}
-.panel h3{font-family:var(--serif);font-size:26px;font-weight:600;letter-spacing:-.4px;margin-bottom:22px;}
-.chips{display:flex;flex-wrap:wrap;gap:10px;}
-.chip{font-size:14.5px;font-weight:600;padding:10px 16px;border-radius:12px;background:var(--paper);border:1px solid var(--line);transition:all .2s;cursor:default;}
-.chip:hover{background:var(--ink);color:var(--paper);border-color:var(--ink);transform:translateY(-2px) rotate(-1deg);}
-.chip.key{background:var(--butter-soft);border-color:#E8D18A;}
-.js .panel:not(.in) .chip{opacity:0;}
-.js .panel.in .chip{animation:pop .55s cubic-bezier(.2,.8,.2,1) backwards;animation-delay:calc(var(--i,0) * 45ms + .15s);}
-@keyframes pop{from{opacity:0;transform:translateY(12px) scale(.96);}}
-.tools{display:flex;flex-direction:column;}
-.tool-row{display:grid;grid-template-columns:200px 1fr;gap:16px;padding:14px 0;border-top:1px solid var(--line);}
-.tool-row:first-child{border-top:none;padding-top:0;}
-@media(max-width:560px){.tool-row{grid-template-columns:1fr;gap:6px;}}
-.tool-row dt{font-size:14px;font-weight:700;}
-.tool-row dd{display:flex;flex-wrap:wrap;gap:6px;}
-.tool-row dd span{font-size:13.5px;font-weight:600;padding:3px 11px;border-radius:8px;background:var(--sky-soft);color:#1F3F80;}
+.skills-grid .card h3{font-size:17px;margin-bottom:16px;padding-bottom:14px;border-bottom:1px solid var(--line);}
+.list{list-style:none;display:flex;flex-direction:column;gap:10px;}
+.list li{font-size:15px;color:var(--text);position:relative;padding-left:18px;}
+.list li::before{content:'';position:absolute;left:0;top:.7em;width:6px;height:6px;border-radius:50%;background:var(--accent);}
+.list li small{color:var(--muted);font-size:13.5px;}
 
 /* ===== EDUCATION ===== */
-.edu{list-style:none;border-top:1.5px solid var(--ink);}
-.edu li{display:grid;grid-template-columns:120px 1fr auto;gap:24px;align-items:center;padding:26px 0;border-bottom:1px solid var(--line);transition:padding .25s,background .25s;}
-.edu li:hover{padding-left:14px;padding-right:14px;background:var(--card);}
-.edu-year{font-family:var(--serif);font-size:34px;font-weight:600;color:var(--accent);line-height:1;}
-.edu-title{font-size:19px;font-weight:700;letter-spacing:-.2px;}
+.edu{list-style:none;border-top:1px solid var(--line);}
+.edu li{display:grid;grid-template-columns:100px 1fr auto;gap:24px;align-items:center;padding:22px 0;border-bottom:1px solid var(--line);}
+.edu-year{font-size:16px;font-weight:600;color:var(--navy);}
+.edu-title{font-size:17px;font-weight:600;color:var(--ink);}
 .edu-org{font-size:15px;color:var(--muted);margin-top:2px;}
-.edu-kind{font-size:12px;font-weight:700;letter-spacing:1px;text-transform:uppercase;padding:6px 12px;border-radius:999px;background:var(--paper-2);color:var(--ink-2);white-space:nowrap;}
-.edu-kind.cert{background:var(--butter);color:var(--ink);}
-.js .edu:not(.in) li{opacity:0;}
-.js .edu.in li{animation:rowIn .7s cubic-bezier(.2,.8,.2,1) backwards;animation-delay:calc(var(--i,0) * 110ms + .1s);}
-@keyframes rowIn{from{opacity:0;transform:translateX(-24px);}}
+.edu-kind{font-size:12.5px;font-weight:600;padding:4px 10px;border-radius:6px;background:#fff;border:1px solid var(--line);color:var(--text);white-space:nowrap;}
+.edu-kind.cert{background:var(--accent-soft);border-color:transparent;color:var(--navy);}
 @media(max-width:640px){
-  .edu li{grid-template-columns:72px 1fr;gap:6px 16px;}
-  .edu-year{font-size:26px;grid-row:span 2;}
-  .edu-kind{grid-column:2;justify-self:start;}
+  .edu li{grid-template-columns:1fr;gap:4px;}
+  .edu-kind{justify-self:start;margin-top:6px;}
 }
 
 /* ===== CONTACT ===== */
-.contact{background:var(--ink);color:var(--paper);border-radius:32px;padding:80px 64px;position:relative;overflow:hidden;}
-@media(max-width:700px){.contact{padding:48px 22px;border-radius:24px;}}
-.contact::before{content:'';position:absolute;width:420px;height:420px;border-radius:50%;background:var(--accent);right:-140px;top:-160px;opacity:.9;animation:drift1 16s ease-in-out infinite alternate;}
-.contact::after{content:'';position:absolute;width:220px;height:220px;border-radius:50%;background:var(--butter);right:140px;bottom:-130px;animation:drift2 12s ease-in-out infinite alternate;}
-@keyframes drift1{to{transform:translate(-60px,40px) scale(1.08);}}
-@keyframes drift2{to{transform:translate(-90px,-24px) scale(.92);}}
-.contact > *{position:relative;z-index:1;}
-.contact .eyebrow{color:var(--paper);}
-.contact .eyebrow b{color:var(--butter);}
-.contact h2{font-family:var(--serif);font-weight:600;font-size:clamp(38px,6vw,76px);line-height:1;letter-spacing:-2px;max-width:760px;}
-.contact h2 em{font-style:italic;color:var(--butter);}
-.contact p{color:#BDB8AE;font-size:17px;max-width:520px;margin-top:20px;}
-.c-links{display:grid;grid-template-columns:1.35fr 1fr 1fr;gap:14px;margin-top:44px;max-width:900px;}
+.contact{background:var(--navy);color:#fff;padding:88px 0;}
+@media(max-width:700px){.contact{padding:64px 0;}}
+.contact .sec-label{color:#9DB9E0;}
+.contact h2{font-family:var(--serif);font-weight:600;font-size:clamp(30px,3.6vw,40px);line-height:1.2;color:#fff;}
+.contact p{color:#C9D5E8;font-size:17px;margin-top:12px;}
+.c-links{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:16px;margin-top:40px;}
 @media(max-width:860px){.c-links{grid-template-columns:1fr;}}
-.c-link{display:flex;align-items:center;gap:14px;padding:18px 20px;border-radius:16px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);text-decoration:none;transition:background .2s,transform .2s;min-width:0;}
-a.c-link:hover{background:rgba(255,255,255,.14);transform:translateY(-3px);}
-.c-ic{width:42px;height:42px;border-radius:12px;background:var(--paper);color:var(--ink);display:grid;place-items:center;flex-shrink:0;}
+.c-link{display:flex;align-items:center;gap:14px;padding:18px 20px;border-radius:var(--r);background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);text-decoration:none;transition:background .2s,border-color .2s;min-width:0;}
+a.c-link:hover{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.3);}
+.c-ic{width:40px;height:40px;border-radius:8px;background:rgba(255,255,255,.1);color:#fff;display:grid;place-items:center;flex-shrink:0;}
 .c-ic svg{width:18px;height:18px;}
-.c-link small{display:block;font-size:11.5px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;color:#9C978D;}
-.c-link b{display:block;font-size:15px;font-weight:700;overflow-wrap:anywhere;}
-@media(min-width:861px){.c-link b{overflow-wrap:normal;white-space:nowrap;}}
-.contact .btn-light{background:var(--paper);color:var(--ink);border-color:var(--paper);margin-top:36px;}
-.contact .btn-light:hover{transform:translateY(-2px);box-shadow:4px 4px 0 var(--accent);}
+.c-link small{display:block;font-size:12px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:#9DB9E0;}
+.c-link b{display:block;font-size:15px;font-weight:600;overflow-wrap:anywhere;}
 
 /* ===== FOOTER ===== */
-.footer{padding:40px 0 48px;}
-.footer-inner{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;font-size:14px;color:var(--muted);font-weight:500;}
-.footer a{font-weight:700;color:var(--ink);text-decoration:none;}
+.footer{padding:28px 0;border-top:1px solid var(--line);}
+.footer-inner{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;font-size:14px;color:var(--muted);}
+.footer a{color:var(--text);text-decoration:none;font-weight:500;}
 .footer a:hover{color:var(--accent);}
 
 /* ===== REVEAL ===== */
-.js .reveal{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.8,.2,1);}
+.js .reveal{opacity:0;transform:translateY(12px);transition:opacity .6s ease,transform .6s ease;}
 .js .reveal.in{opacity:1;transform:none;}
 @media (prefers-reduced-motion: reduce){
-  *,*::before,*::after{animation:none !important;transition:none !important;}
+  *{transition:none !important;}
   .js .reveal{opacity:1;transform:none;}
-  .js .g-bar{transform:none;}
-  .js .hero h1 .w > span{transform:none;}
-  .js .hero h1 .hl::after{transform:rotate(-1deg);}
-  .js .reveal:not(.in) .eyebrow::after{transform:none;}
-  .js .panel .chip,.js .edu li,.js .job.reveal li{opacity:1 !important;transform:none !important;}
   html{scroll-behavior:auto;}
 }
 </style>
@@ -343,10 +209,9 @@ a.c-link:hover{background:rgba(255,255,255,.14);transform:translateY(-3px);}
 </head>
 <body>
 
-<!-- ===== NAV ===== -->
 <header class="nav" id="nav">
   <div class="wrap nav-inner">
-    <a href="#top" class="brand"><span class="brand-mark">R</span>Rupa Mohanty</a>
+    <a href="#top" class="brand">Rupa Mohanty<span>Project Coordinator</span></a>
     <ul class="nav-links" id="navLinks">
       <li><a href="#about">About</a></li>
       <li><a href="#workflow">How I work</a></li>
@@ -355,12 +220,11 @@ a.c-link:hover{background:rgba(255,255,255,.14);transform:translateY(-3px);}
       <li><a href="#education">Education</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
-    <div class="nav-cta">
-      <a class="btn btn-dark btn-sm" href="mailto:rupamohanty1998@gmail.com">Email me</a>
+    <div class="nav-right">
+      <a class="btn btn-outline btn-sm" href="Rupa%20Mohanty%20-%20Resume.pdf" target="_blank" rel="noopener">Resume</a>
       <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks"><span></span></button>
     </div>
   </div>
-  <div class="progress" id="progress"></div>
 </header>
 
 <main id="top">
@@ -368,58 +232,47 @@ a.c-link:hover{background:rgba(255,255,255,.14);transform:translateY(-3px);}
   <!-- ===== HERO ===== -->
   <section class="hero">
     <div class="wrap hero-grid">
-      <div>
-        <div class="status reveal">Project Coordinator · Bhubaneswar</div>
-        <h1 id="heroTitle"><span class="w"><span>Keeping</span></span> <span class="w"><span>projects</span></span> <span class="w"><span><em>on</em></span></span> <span class="w"><span><em>track</em>,</span></span> <span class="w"><span>from</span></span> <span class="hl"><span class="w"><span>PO</span></span> <span class="w"><span>to</span></span> <span class="w"><span>dispatch.</span></span></span></h1>
-        <p class="hero-sub reveal" style="transition-delay:.55s">I'm Rupa, a Project Coordinator with 7+ years of experience across manufacturing, environmental consultancy, electrical consultancy and the lubricants industry.</p>
-        <div class="hero-actions reveal" style="transition-delay:.7s">
-          <a class="btn btn-dark" href="mailto:rupamohanty1998@gmail.com">
+      <div class="reveal">
+        <div class="kicker">Project Coordinator</div>
+        <h1>Rupa Mohanty</h1>
+        <p class="hero-sub">Project Coordinator with 7+ years of experience across manufacturing, environmental consultancy, electrical consultancy and the lubricants industry. I drive projects from order to dispatch and warranty support.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="mailto:rupamohanty1998@gmail.com">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
             Get in touch
           </a>
-          <a class="btn btn-ghost" href="#experience">
-            View experience
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
+          <a class="btn btn-outline" href="Rupa%20Mohanty%20-%20Resume.pdf" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>
+            Download resume
           </a>
         </div>
-        <div class="hero-meta reveal" style="transition-delay:.85s">
+        <div class="hero-meta">
           <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.1 7-12a7 7 0 10-14 0c0 5.9 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>Bhubaneswar, Odisha</span>
           <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 012-2h4a2 2 0 012 2v2"/></svg>Currently at Vdeal System Limited</span>
         </div>
       </div>
-
-      <div class="portrait reveal" id="portrait" style="transition-delay:.3s">
-        <div class="portrait-frame">
+      <div class="photo reveal">
+        <div class="photo-frame">
           <img src="img/profile.png" alt="Portrait of Rupa Mohanty" width="438" height="570"/>
         </div>
-        <div class="badge badge-1"><small>Experience</small><b>7+ years</b></div>
-        <div class="badge badge-2"><small>Speciality</small>FMS / MIS<br/>reporting</div>
       </div>
     </div>
 
     <div class="wrap">
-      <div class="stats">
-        <div class="stat reveal"><div class="stat-num" data-count="7">7<sup>+</sup></div><div class="stat-label">Years of experience<small>Since July 2019</small></div></div>
-        <div class="stat reveal"><div class="stat-num" data-count="4">4</div><div class="stat-label">Industries<small>Manufacturing, environmental, electrical, lubricants</small></div></div>
-        <div class="stat reveal"><div class="stat-num" data-count="7">7</div><div class="stat-label">Teams aligned per project<small>Sales to Production, Vdeal</small></div></div>
-        <div class="stat reveal"><div class="stat-num" data-count="4">4</div><div class="stat-label">Organisations<small>Since 2019</small></div></div>
+      <div class="stats reveal">
+        <div class="stat"><div class="stat-num">7+</div><div class="stat-label">Years of experience<small>Since July 2019</small></div></div>
+        <div class="stat"><div class="stat-num">4</div><div class="stat-label">Industries<small>Manufacturing, environmental, electrical, lubricants</small></div></div>
+        <div class="stat"><div class="stat-num">7</div><div class="stat-label">Teams aligned per project<small>Sales to Production, Vdeal</small></div></div>
+        <div class="stat"><div class="stat-num">4</div><div class="stat-label">Organisations<small>Since 2019</small></div></div>
       </div>
     </div>
   </section>
 
-  <!-- ===== MARQUEE ===== -->
-  <div class="marquee-wrap"><div class="marquee" aria-hidden="true">
-    <div class="marquee-track">
-      <span>Project Coordination</span><span>FMS / MIS Reporting</span><span>PO &amp; BOM Tracking</span><span>Vendor Coordination</span><span>Client Communication</span><span>ERPNext</span><span>Project Libre</span><span>Tally ERP 9</span>
-      <span>Project Coordination</span><span>FMS / MIS Reporting</span><span>PO &amp; BOM Tracking</span><span>Vendor Coordination</span><span>Client Communication</span><span>ERPNext</span><span>Project Libre</span><span>Tally ERP 9</span>
-    </div>
-  </div></div>
-
   <!-- ===== ABOUT ===== -->
-  <section class="section" id="about">
+  <section class="section alt" id="about">
     <div class="wrap">
       <div class="sec-head reveal">
-        <div class="eyebrow"><b>01</b>About me</div>
+        <div class="sec-label">About</div>
         <h2 class="h2">From order to dispatch, and through warranty support.</h2>
       </div>
       <div class="about-grid">
@@ -427,188 +280,165 @@ a.c-link:hover{background:rgba(255,255,255,.14);transform:translateY(-3px);}
           <p>I'm a <strong>Project Coordinator with 7+ years of experience</strong> across manufacturing, environmental consultancy (fire and water safety installations), electrical consultancy and the lubricants industry.</p>
           <p>I drive <strong>end-to-end project execution, from order to dispatch and warranty support</strong>, by tracking progress through FMS and MIS reports and aligning Sales, Design, Purchase, Production, Quality and Accounts teams.</p>
           <p>I also bring a strong background in vendor coordination, logistics and operations.</p>
-          <div class="seeking">
+          <div class="industries">
             <h3>Industries</h3>
-            <div class="pills">
-              <span class="pill">Manufacturing</span>
-              <span class="pill">Environmental consultancy</span>
-              <span class="pill">Electrical consultancy</span>
-              <span class="pill">Lubricants</span>
+            <div class="tags">
+              <span class="tag">Manufacturing</span>
+              <span class="tag">Environmental consultancy</span>
+              <span class="tag">Electrical consultancy</span>
+              <span class="tag">Lubricants</span>
             </div>
           </div>
         </div>
         <div class="focus-list reveal">
-          <div class="focus">
-            <div class="focus-n">01</div>
-            <div><h3>Project lifecycle tracking</h3><p>Tracking electrical panel manufacturing projects end to end through FMS sheets: status, pending activities and timelines.</p></div>
-          </div>
-          <div class="focus">
-            <div class="focus-n">02</div>
-            <div><h3>MIS reporting &amp; escalation</h3><p>Preparing MIS reports on progress, pending activities, escalations and execution status, and escalating critical issues to prevent delays.</p></div>
-          </div>
-          <div class="focus">
-            <div class="focus-n">03</div>
-            <div><h3>Client &amp; team coordination</h3><p>Acting as the client's point of contact and the link between Sales, Electrical Design, Mechanical, Purchase, Stores, Quality and Production.</p></div>
-          </div>
+          <div class="focus"><h3>Project lifecycle tracking</h3><p>Tracking electrical panel manufacturing projects end to end through FMS sheets: status, pending activities and timelines.</p></div>
+          <div class="focus"><h3>MIS reporting &amp; escalation</h3><p>Preparing MIS reports on progress, pending activities, escalations and execution status, and escalating critical issues to prevent delays.</p></div>
+          <div class="focus"><h3>Client &amp; team coordination</h3><p>Acting as the client's point of contact and the link between Sales, Electrical Design, Mechanical, Purchase, Stores, Quality and Production.</p></div>
         </div>
       </div>
     </div>
   </section>
 
   <!-- ===== WORKFLOW ===== -->
-  <section class="section flow-sec" id="workflow">
+  <section class="section" id="workflow">
     <div class="wrap">
       <div class="sec-head reveal">
-        <div class="eyebrow"><b>02</b>How I work</div>
+        <div class="sec-label">How I work</div>
         <h2 class="h2">Following every project from order to after-sales.</h2>
         <p class="lead">At Vdeal System Limited, I act as the link between Sales, Electrical Design, Mechanical, Purchase, Stores, Quality and Production, and track every stage in FMS sheets.</p>
       </div>
-      <ol class="flow reveal" id="flow">
-        <li><span class="flow-dot" aria-hidden="true"></span><h3>PO verification</h3></li>
-        <li><span class="flow-dot" aria-hidden="true"></span><h3>Drawings &amp; BOMs</h3></li>
-        <li><span class="flow-dot" aria-hidden="true"></span><h3>Approvals</h3></li>
-        <li><span class="flow-dot" aria-hidden="true"></span><h3>Vendor coordination</h3></li>
-        <li><span class="flow-dot" aria-hidden="true"></span><h3>Manufacturing orders</h3></li>
-        <li><span class="flow-dot" aria-hidden="true"></span><h3>Dispatch approval</h3><p>Client approval secured before panel dispatch</p></li>
-        <li><span class="flow-dot" aria-hidden="true"></span><h3>Post-delivery service</h3><p>Warranty issues handled with the Service team through to closure</p></li>
+      <ol class="flow reveal">
+        <li><h3>PO verification</h3></li>
+        <li><h3>Drawings &amp; BOMs</h3></li>
+        <li><h3>Approvals</h3></li>
+        <li><h3>Vendor coordination</h3></li>
+        <li><h3>Manufacturing orders</h3></li>
+        <li><h3>Dispatch approval</h3><p>Client approval secured before panel dispatch</p></li>
+        <li><h3>Post-delivery service</h3><p>Warranty issues handled with the Service team through to closure</p></li>
       </ol>
       <div class="flow-foot reveal">
-        <div class="flow-card"><h3>Clients &amp; Accounts</h3><p>Client point of contact for calls and emails, internal and client meetings with MOMs, and invoicing and payment follow-ups with Accounts.</p></div>
-        <div class="flow-card"><h3>Bottlenecks &amp; reporting</h3><p>Identifying bottlenecks, escalating critical issues to senior management to prevent delays, and preparing MIS reports on execution status.</p></div>
+        <div class="card"><h3>Clients &amp; Accounts</h3><p>Client point of contact for calls and emails, internal and client meetings with MOMs, and invoicing and payment follow-ups with Accounts.</p></div>
+        <div class="card"><h3>Bottlenecks &amp; reporting</h3><p>Identifying bottlenecks, escalating critical issues to senior management to prevent delays, and preparing MIS reports on execution status.</p></div>
       </div>
     </div>
   </section>
 
   <!-- ===== EXPERIENCE ===== -->
-  <section class="section" id="experience">
+  <section class="section alt" id="experience">
     <div class="wrap">
       <div class="sec-head reveal">
-        <div class="eyebrow"><b>03</b>Experience</div>
+        <div class="sec-label">Experience</div>
         <h2 class="h2">Seven years, four organisations.</h2>
       </div>
-
-      <div class="gantt reveal" id="gantt">
-        <div class="gantt-title"><h3>Career timeline</h3><span>2019 to present · hover a bar</span></div>
-        <div class="g-body" id="gBody"></div>
-      </div>
-
       <div class="jobs">
         <article class="job reveal">
-          <div class="job-meta">
+          <div>
             <div class="job-when now">Apr 2026 – Present</div>
             <h3 class="job-role">Project Coordinator</h3>
             <div class="job-co">Vdeal System Limited</div>
           </div>
-          <div>
-            <ul>
-              <li>Own end-to-end tracking of electrical panel manufacturing projects through FMS sheets, monitoring status, pending activities and timelines.</li>
-              <li>Act as the link between Sales, Electrical Design, Mechanical, Purchase, Stores, Quality and Production for PO verification, drawings, BOMs, approvals, vendor coordination and manufacturing orders.</li>
-              <li>Serve as the client's point of contact: manage calls and emails, run internal and client meetings, prepare MOMs and secure client approval before panel dispatch.</li>
-              <li>Identify project bottlenecks and escalate critical issues to senior management to prevent delays.</li>
-              <li>Drive invoicing and payment follow-ups with Accounts and clients, keeping documentation complete.</li>
-              <li>Manage post-delivery service issues during warranty with the Service team and clients, through to closure.</li>
-              <li>Prepare MIS reports on project progress, pending activities, escalations and execution status.</li>
-            </ul>
-          </div>
+          <ul>
+            <li>Own end-to-end tracking of electrical panel manufacturing projects through FMS sheets, monitoring status, pending activities and timelines.</li>
+            <li>Act as the link between Sales, Electrical Design, Mechanical, Purchase, Stores, Quality and Production for PO verification, drawings, BOMs, approvals, vendor coordination and manufacturing orders.</li>
+            <li>Serve as the client's point of contact: manage calls and emails, run internal and client meetings, prepare MOMs and secure client approval before panel dispatch.</li>
+            <li>Identify project bottlenecks and escalate critical issues to senior management to prevent delays.</li>
+            <li>Drive invoicing and payment follow-ups with Accounts and clients, keeping documentation complete.</li>
+            <li>Manage post-delivery service issues during warranty with the Service team and clients, through to closure.</li>
+            <li>Prepare MIS reports on project progress, pending activities, escalations and execution status.</li>
+          </ul>
         </article>
 
         <article class="job reveal">
-          <div class="job-meta">
+          <div>
             <div class="job-when">Jul 2024 – Mar 2026</div>
             <h3 class="job-role">Administrative Coordinator</h3>
             <div class="job-co">Sai BioCare Pvt. Ltd.</div>
           </div>
-          <div>
-            <ul>
-              <li>Coordinated environmental consultancy projects, including fire safety and water safety installations, from initiation to completion.</li>
-              <li>Aligned cross-functional teams to keep project tasks on schedule and reduce process delays.</li>
-              <li>Tracked task progress and followed up on pending activities, improving on-time task completion.</li>
-              <li>Trained new joiners on the ERP system and was part of the team that decided on ERP modifications to match business needs.</li>
-              <li>Introduced standard meeting protocols, ensuring every meeting was documented and action items were tracked.</li>
-            </ul>
-          </div>
+          <ul>
+            <li>Coordinated environmental consultancy projects, including fire safety and water safety installations, from initiation to completion.</li>
+            <li>Aligned cross-functional teams to keep project tasks on schedule and reduce process delays.</li>
+            <li>Tracked task progress and followed up on pending activities, improving on-time task completion.</li>
+            <li>Trained new joiners on the ERP system and was part of the team that decided on ERP modifications to match business needs.</li>
+            <li>Introduced standard meeting protocols, ensuring every meeting was documented and action items were tracked.</li>
+          </ul>
         </article>
 
         <article class="job reveal">
-          <div class="job-meta">
+          <div>
             <div class="job-when">Jun 2022 – Jun 2024</div>
             <h3 class="job-role">Administrative Executive</h3>
             <div class="job-co">Gayatri Group</div>
           </div>
-          <div>
-            <ul>
-              <li>Supported project coordination for a government-licensed electrical engineering and consultancy firm delivering turnkey projects, acting as the link between clients and internal teams.</li>
-              <li>Coordinated with vendors and prepared payment files to process vendor payments.</li>
-              <li>Managed logistics for vehicle and driver operations, including service scheduling, driver leave and attendance sheets.</li>
-              <li>Planned travel and event logistics while keeping operational costs under control.</li>
-              <li>Strengthened client communication, improving response times and customer satisfaction.</li>
-              <li>Introduced structured documentation practices, making records easier to access.</li>
-            </ul>
-          </div>
+          <ul>
+            <li>Supported project coordination for a government-licensed electrical engineering and consultancy firm delivering turnkey projects, acting as the link between clients and internal teams.</li>
+            <li>Coordinated with vendors and prepared payment files to process vendor payments.</li>
+            <li>Managed logistics for vehicle and driver operations, including service scheduling, driver leave and attendance sheets.</li>
+            <li>Planned travel and event logistics while keeping operational costs under control.</li>
+            <li>Strengthened client communication, improving response times and customer satisfaction.</li>
+            <li>Introduced structured documentation practices, making records easier to access.</li>
+          </ul>
         </article>
 
         <article class="job reveal">
-          <div class="job-meta">
+          <div>
             <div class="job-when">Jul 2019 – May 2022</div>
             <h3 class="job-role">Operations Associate</h3>
             <div class="job-co">Kemron Lubricants</div>
           </div>
-          <div>
-            <ul>
-              <li>Supported operations for a lubricant supplier, following up on vendor payments until each was cleared.</li>
-              <li>Coordinated with the Sales team and kept clients updated on the status of their lubricant orders.</li>
-              <li>Maintained financial records for daily operations and prepared internal reports for management.</li>
-              <li>Supported the team in day-to-day operations and process improvements.</li>
-            </ul>
-          </div>
+          <ul>
+            <li>Supported operations for a lubricant supplier, following up on vendor payments until each was cleared.</li>
+            <li>Coordinated with the Sales team and kept clients updated on the status of their lubricant orders.</li>
+            <li>Maintained financial records for daily operations and prepared internal reports for management.</li>
+            <li>Supported the team in day-to-day operations and process improvements.</li>
+          </ul>
         </article>
       </div>
     </div>
   </section>
 
   <!-- ===== SKILLS ===== -->
-  <section class="section" id="skills" style="padding-top:20px;">
+  <section class="section" id="skills">
     <div class="wrap">
       <div class="sec-head reveal">
-        <div class="eyebrow"><b>04</b>Skills</div>
+        <div class="sec-label">Skills</div>
         <h2 class="h2">The skills and tools behind the work.</h2>
       </div>
-      <div class="skills-grid">
-        <div class="panel reveal">
+      <div class="skills-grid reveal">
+        <div class="card">
           <h3>Project coordination</h3>
-          <div class="chips">
-            <span class="chip key">Project lifecycle tracking</span>
-            <span class="chip key">FMS / MIS reporting</span>
-            <span class="chip key">PO and BOM tracking</span>
-            <span class="chip key">MOMs and escalation management</span>
-          </div>
+          <ul class="list">
+            <li>Project lifecycle tracking</li>
+            <li>FMS / MIS reporting</li>
+            <li>PO and BOM tracking</li>
+            <li>MOMs and escalation management</li>
+          </ul>
         </div>
-        <div class="panel reveal">
+        <div class="card">
           <h3>Operations</h3>
-          <div class="chips">
-            <span class="chip">Vendor coordination and payments</span>
-            <span class="chip">Logistics</span>
-            <span class="chip">Client order updates</span>
-            <span class="chip">Documentation</span>
-          </div>
+          <ul class="list">
+            <li>Vendor coordination and payments</li>
+            <li>Logistics</li>
+            <li>Client order updates</li>
+            <li>Documentation</li>
+          </ul>
         </div>
-        <div class="panel reveal tools-panel">
+        <div class="card">
           <h3>Tools</h3>
-          <dl class="tools">
-            <div class="tool-row"><dt>Office</dt><dd><span>MS Excel</span><span>MS Word</span><span>MS PowerPoint</span></dd></div>
-            <div class="tool-row"><dt>Accounting &amp; ERP</dt><dd><span>Tally ERP 9</span><span>ERPNext</span></dd></div>
-            <div class="tool-row"><dt>Project &amp; task management</dt><dd><span>Project Libre</span><span>ClickUp</span><span>Asana</span></dd></div>
-          </dl>
+          <ul class="list">
+            <li>MS Office <small>(Excel, Word, PowerPoint)</small></li>
+            <li>Tally ERP 9, ERPNext</li>
+            <li>Project Libre, ClickUp, Asana</li>
+          </ul>
         </div>
       </div>
     </div>
   </section>
 
   <!-- ===== EDUCATION ===== -->
-  <section class="section" id="education" style="padding-top:20px;">
+  <section class="section alt" id="education">
     <div class="wrap">
       <div class="sec-head reveal">
-        <div class="eyebrow"><b>05</b>Education</div>
+        <div class="sec-label">Education</div>
         <h2 class="h2">Education &amp; certification.</h2>
       </div>
       <ul class="edu reveal">
@@ -621,30 +451,24 @@ a.c-link:hover{background:rgba(255,255,255,.14);transform:translateY(-3px);}
   </section>
 
   <!-- ===== CONTACT ===== -->
-  <section class="section" id="contact" style="padding-top:20px;">
-    <div class="wrap">
-      <div class="contact reveal">
-        <div class="eyebrow"><b>06</b>Contact</div>
-        <h2>Let's keep your next project <em>on track.</em></h2>
-        <p>You can reach me by email or phone.</p>
-        <div class="c-links">
-          <a class="c-link" href="mailto:rupamohanty1998@gmail.com">
-            <span class="c-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span>
-            <span><small>Email</small><b>rupamohanty1998@gmail.com</b></span>
-          </a>
-          <a class="c-link" href="tel:+919337042442">
-            <span class="c-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2"/></svg></span>
-            <span><small>Phone</small><b>+91 93370 42442</b></span>
-          </a>
-          <div class="c-link">
-            <span class="c-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.1 7-12a7 7 0 10-14 0c0 5.9 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg></span>
-            <span><small>Location</small><b>Bhubaneswar, Odisha</b></span>
-          </div>
-        </div>
-        <a class="btn btn-light" href="mailto:rupamohanty1998@gmail.com">
-          Send an email
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
+  <section class="contact" id="contact">
+    <div class="wrap reveal">
+      <div class="sec-label">Contact</div>
+      <h2>Let's talk about your next project.</h2>
+      <p>You can reach me by email or phone.</p>
+      <div class="c-links">
+        <a class="c-link" href="mailto:rupamohanty1998@gmail.com">
+          <span class="c-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span>
+          <span><small>Email</small><b>rupamohanty1998@gmail.com</b></span>
         </a>
+        <a class="c-link" href="tel:+919337042442">
+          <span class="c-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2"/></svg></span>
+          <span><small>Phone</small><b>+91 93370 42442</b></span>
+        </a>
+        <div class="c-link">
+          <span class="c-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.1 7-12a7 7 0 10-14 0c0 5.9 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg></span>
+          <span><small>Location</small><b>Bhubaneswar, Odisha</b></span>
+        </div>
       </div>
     </div>
   </section>
@@ -652,22 +476,14 @@ a.c-link:hover{background:rgba(255,255,255,.14);transform:translateY(-3px);}
 
 <footer class="footer">
   <div class="wrap footer-inner">
-    <span>© <span id="yr">2026</span> Rupa Mohanty · Project Coordinator</span>
-    <a href="#top">Back to top ↑</a>
+    <span>© <span id="yr">2026</span> Rupa Mohanty</span>
+    <a href="#top">Back to top</a>
   </div>
 </footer>
 
 <script>
-// Nav: border on scroll + mobile menu
 const nav = document.getElementById('nav');
 const menuBtn = document.getElementById('menuBtn');
-const progress = document.getElementById('progress');
-const onScroll = () => {
-  nav.classList.toggle('scrolled', scrollY > 10);
-  const h = document.documentElement.scrollHeight - innerHeight;
-  progress.style.transform = `scaleX(${h > 0 ? scrollY / h : 0})`;
-};
-addEventListener('scroll', onScroll, {passive:true}); onScroll();
 menuBtn.addEventListener('click', () => {
   const open = nav.classList.toggle('open');
   menuBtn.setAttribute('aria-expanded', open);
@@ -677,111 +493,11 @@ document.querySelectorAll('.nav-links a').forEach(a => a.addEventListener('click
 }));
 document.getElementById('yr').textContent = new Date().getFullYear();
 
-// Career timeline (Gantt)
-const jobs = [
-  {co:'Kemron Lubricants', role:'Operations Associate', from:[2019,7], to:[2022,5], c:'c1'},
-  {co:'Gayatri Group', role:'Administrative Executive', from:[2022,6], to:[2024,6], c:'c2'},
-  {co:'Sai BioCare Pvt. Ltd.', role:'Administrative Coordinator', from:[2024,7], to:[2026,3], c:'c3'},
-  {co:'Vdeal System Limited', role:'Project Coordinator', from:[2026,4], to:null, c:'c4'}
-];
-const now = new Date(), nowYM = [now.getFullYear(), now.getMonth() + 1];
-const startY = 2019, endY = Math.max(2027, nowYM[0] + 1);
-const total = (endY - startY) * 12;
-const idx = ([y, m]) => (y - startY) * 12 + (m - 1);
-const span = n => { const y = Math.floor(n / 12), m = n % 12; return [y ? y + (y > 1 ? ' yrs' : ' yr') : '', m ? m + (m > 1 ? ' mos' : ' mo') : ''].filter(Boolean).join(' '); };
-const body = document.getElementById('gBody');
-let html = '<div class="g-grid">' + Array.from({length:endY - startY}, () => '<div></div>').join('') + '</div>';
-jobs.forEach((j, i) => {
-  const s = idx(j.from), e = idx(j.to || nowYM) + 1;
-  const left = s / total * 100, width = (e - s) / total * 100;
-  html += `<div class="g-row"><div class="g-label">${j.co}<small>${j.role}</small></div>
-    <div class="g-track"><div class="g-bar ${j.c}${j.to ? '' : ' live'}" style="left:${left}%;width:${width}%;transition-delay:${i * .18}s" title="${span(e - s)}">${span(e - s)}</div></div></div>`;
-});
-html += '<div class="g-axis"><span></span><div class="g-years">' +
-  Array.from({length:endY - startY}, (_, i) => `<span>${startY + i}</span>`).join('') + '</div></div>';
-body.innerHTML = html;
-body.querySelectorAll('.g-bar').forEach(b => { if (b.scrollWidth > b.clientWidth) b.textContent = ''; });
-
-// Reveal on scroll
 const io = new IntersectionObserver(entries => entries.forEach(e => {
   if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
-}), {threshold:.12, rootMargin:'0px 0px -40px 0px'});
+}), {threshold:.1, rootMargin:'0px 0px -40px 0px'});
 document.querySelectorAll('.reveal').forEach(el => io.observe(el));
 
-// Count-up stats
-const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-// Stagger indexes
-document.querySelectorAll('#heroTitle .w').forEach((w, i) => w.style.setProperty('--i', i));
-document.querySelectorAll('.chips, .edu, .job ul').forEach(list => [...list.children].forEach((c, i) => c.style.setProperty('--i', i)));
-requestAnimationFrame(() => document.getElementById('heroTitle').classList.add('in'));
-
-// Portrait follows the pointer
-const portrait = document.getElementById('portrait');
-if (!reduce && matchMedia('(pointer:fine)').matches) {
-  const hero = document.querySelector('.hero');
-  hero.addEventListener('pointermove', e => {
-    const r = portrait.getBoundingClientRect();
-    portrait.style.setProperty('--mx', ((e.clientX - (r.left + r.width / 2)) / innerWidth).toFixed(3));
-    portrait.style.setProperty('--my', ((e.clientY - (r.top + r.height / 2)) / innerHeight).toFixed(3));
-  });
-  hero.addEventListener('pointerleave', () => { portrait.style.setProperty('--mx', 0); portrait.style.setProperty('--my', 0); });
-}
-
-// Marquee: speed and direction follow scrolling
-const track = document.querySelector('.marquee-track');
-if (!reduce && track) {
-  let x = 0, last = scrollY, vel = 0, dir = 1;
-  const loop = () => {
-    const d = scrollY - last; last = scrollY;
-    if (d) dir = d > 0 ? 1 : -1;
-    vel += (Math.min(Math.abs(d), 60) * .5 - vel) * .08;
-    const half = track.scrollWidth / 2;
-    x -= (.55 + vel) * dir;
-    if (x <= -half) x += half;
-    if (x > 0) x -= half;
-    track.style.transform = `translateX(${x}px)`;
-    requestAnimationFrame(loop);
-  };
-  requestAnimationFrame(loop);
-}
-
-// Workflow: progress runs through the stages while visible
-const flow = document.getElementById('flow');
-if (flow && !reduce) {
-  const steps = [...flow.children];
-  let k = -1, timer = null;
-  const vertical = () => matchMedia('(max-width:1000px)').matches;
-  const step = () => {
-    k++;
-    if (k >= steps.length) {
-      k = -1; flow.classList.add('reset');
-      steps.forEach(s => s.classList.remove('on', 'done'));
-      flow.style.setProperty('--fill', '0px');
-      requestAnimationFrame(() => requestAnimationFrame(() => flow.classList.remove('reset')));
-      timer = setTimeout(step, 700); return;
-    }
-    steps.forEach((s, i) => { s.classList.toggle('done', i < k); s.classList.toggle('on', i === k); });
-    flow.style.setProperty('--fill', (vertical() ? steps[k].offsetTop : steps[k].offsetLeft) + 'px');
-    timer = setTimeout(step, k === steps.length - 1 ? 2400 : 1150);
-  };
-  new IntersectionObserver(([e]) => {
-    if (e.isIntersecting && !timer) { flow.classList.add('running'); step(); }
-    else if (!e.isIntersecting && timer) { clearTimeout(timer); timer = null; }
-  }, {threshold:.3}).observe(flow);
-}
-const cio = new IntersectionObserver(entries => entries.forEach(e => {
-  if (!e.isIntersecting) return;
-  cio.unobserve(e.target);
-  if (reduce) return;
-  const el = e.target, target = +el.dataset.count, node = el.firstChild;
-  const t0 = performance.now();
-  const tick = t => { const p = Math.min((t - t0) / 1200, 1); node.textContent = Math.round(target * (1 - Math.pow(1 - p, 3))); if (p < 1) requestAnimationFrame(tick); };
-  requestAnimationFrame(tick);
-}), {threshold:.6});
-document.querySelectorAll('[data-count]').forEach(el => cio.observe(el));
-
-// Active nav link
 const links = [...document.querySelectorAll('.nav-links a')];
 const sio = new IntersectionObserver(entries => entries.forEach(e => {
   if (e.isIntersecting) links.forEach(l => l.classList.toggle('active', l.getAttribute('href') === '#' + e.target.id));
