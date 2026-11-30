@@ -48,8 +48,8 @@ body{font-family:var(--f);background:var(--bg);color:var(--text);font-size:15px;
 body::before{content:'';position:fixed;inset:0;opacity:.03;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");pointer-events:none;z-index:9999;}
  
 /* ===== LAYOUT ===== */
-.layout{display:grid;grid-template-columns:280px 1fr;min-height:100vh;max-width:1280px;margin:0 auto;}
-@media(max-width:900px){.layout{grid-template-columns:1fr;}}
+.layout{display:grid;grid-template-columns:280px minmax(0,1fr);min-height:100vh;max-width:1280px;margin:0 auto;}
+@media(max-width:900px){.layout{grid-template-columns:minmax(0,1fr);}}
  
 /* ===== SIDEBAR ===== */
 .sidebar{position:sticky;top:0;height:100vh;overflow-y:auto;background:var(--bg1);border-right:1px solid var(--border);display:flex;flex-direction:column;padding:0;z-index:100;}
@@ -118,7 +118,7 @@ body::before{content:'';position:fixed;inset:0;opacity:.03;background-image:url(
 .kpi-item::before{content:'';position:absolute;bottom:0;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent,var(--sky),transparent);transform:scaleX(0);transition:transform .4s;}
 .kpi-item:hover::before{transform:scaleX(1);}
 .kpi-num{font-family:var(--fh);font-size:42px;font-weight:800;color:var(--white);line-height:1;margin-bottom:4px;}
-.kpi-num span{font-size:22px;color:var(--sky);}
+.kpi-num span:last-child{font-size:22px;color:var(--sky);}
 .kpi-label{font-size:12px;color:var(--text3);font-weight:500;letter-spacing:.3px;}
  
 /* ===== SECTION ===== */
@@ -127,6 +127,7 @@ body::before{content:'';position:fixed;inset:0;opacity:.03;background-image:url(
 .section-header{display:flex;align-items:flex-end;justify-content:space-between;margin-bottom:36px;}
 .section-label{font-family:var(--fm);font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--sky);margin-bottom:6px;}
 .section-title{font-family:var(--fh);font-size:28px;font-weight:800;color:var(--white);line-height:1.1;}
+@media(max-width:600px){.section-num{display:none;}}
 .section-num{font-family:var(--fh);font-size:72px;font-weight:800;color:transparent;-webkit-text-stroke:1px rgba(75,163,212,.12);line-height:1;user-select:none;}
  
 /* ===== ABOUT ===== */
